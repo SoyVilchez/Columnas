@@ -1,6 +1,6 @@
 ---
 name: columna
-description: Guía paso a paso para escribir una columna de opinión para El Soberano o Punto de Referencia (SPR México), desde la tesis hasta la versión lista para entregar, con verificación de datos y revisión de estilo. Úsala cuando quiera escribir, planear o revisar una columna.
+description: Guía paso a paso para escribir una columna de opinión para El Soberano o Punto de Opinión (SPR México), desde la tesis hasta la versión lista para entregar, con verificación de datos y revisión de estilo. Úsala cuando quiera escribir, planear o revisar una columna.
 ---
 
 # Escribir una columna paso a paso
@@ -11,9 +11,8 @@ Sigue las reglas de `CLAUDE.md` en todo momento (español de México, verificaci
 
 Confirma o pregunta:
 
-- Medio: El Soberano o Punto de Referencia (SPR México).
-- Fecha de entrega. Para El Soberano es miércoles y la periodicidad es quincenal; si no sabes qué miércoles toca, pregunta.
-- Extensión (consulta la tabla de `CLAUDE.md`; si está "[POR DEFINIR]", pregúntame).
+- Medio y fecha de entrega. Calcúlalos con las fechas ancla de `CLAUDE.md` (Punto de Opinión: miércoles; El Soberano: martes; cada medio cada 14 días, alternados) y confírmamelos.
+- Extensión: 3,500 caracteres con espacios para ambos medios.
 - Tema y, si ya la tengo, mi postura.
 
 Crea el archivo en `borradores/AAAA-MM-DD-medio-tema.md`.
@@ -52,7 +51,7 @@ Propón un esquema breve:
 
 ## Paso 5. Borrador
 
-Redacta en prosa corrida, sin subtítulos, viñetas ni negritas en el cuerpo. Respeta la extensión. Marca en el texto **[SIN VERIFICAR]** todo lo que no esté confirmado en la tabla.
+Redacta en prosa corrida, sin subtítulos, viñetas ni negritas en el cuerpo. Apunta a 3,300–3,500 caracteres con espacios; mide con `wc -m` sobre el cuerpo del texto (sin título ni notas). Marca en el texto **[SIN VERIFICAR]** todo lo que no esté confirmado en la tabla.
 
 ## Paso 6. Revisión
 
@@ -64,7 +63,7 @@ Revisa el borrador contra esta lista y reporta qué corregiste:
 - [ ] "Coalición" usado solo para Morena + PT + PVEM juntos.
 - [ ] Léxico de México, sin anglicismos innecesarios.
 - [ ] La tesis se sostiene de principio a fin y la objeción principal está respondida.
-- [ ] Extensión dentro del límite (da el conteo de palabras).
+- [ ] Máximo 3,500 caracteres con espacios (da el conteo exacto, sin título ni notas).
 
 Señala también, con franqueza, el punto más débil del argumento.
 

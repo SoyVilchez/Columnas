@@ -4,13 +4,19 @@ Repositorio de trabajo para mis columnas de opinión. Estas reglas aplican a tod
 
 ## Medios
 
-| Medio | Periodicidad | Entrega | Extensión |
+| Medio | Periodicidad | Día de entrega | Extensión |
 |---|---|---|---|
-| El Soberano | Quincenal | Miércoles | [POR DEFINIR] |
-| Punto de Referencia (SPR México) | [POR DEFINIR] | [POR DEFINIR] | [POR DEFINIR] |
+| Punto de Opinión (SPR México) | Quincenal | Miércoles | 3,500 caracteres con espacios |
+| El Soberano | Quincenal | Martes | 3,500 caracteres con espacios |
 
-- Antes de empezar una columna, confirma para cuál de los dos medios es. Si no lo digo, pregunta.
-- El Soberano es quincenal: no todos los miércoles hay entrega. Si no sabes qué miércoles toca, pregunta en lugar de suponer.
+Los medios se alternan: cada semana hay una sola entrega. Fechas ancla para calcular las siguientes (sumar 14 días):
+
+- Punto de Opinión: miércoles 2 de diciembre de 2026 → 16 y 30 de diciembre, 13 de enero de 2027…
+- El Soberano: martes 8 de diciembre de 2026 → 22 de diciembre, 5 y 19 de enero de 2027…
+
+- Antes de empezar una columna, confirma para cuál de los dos medios es. Si no lo digo, dedúcelo del calendario y dímelo.
+- La extensión se mide en caracteres con espacios, no en palabras. El límite es de 3,500; informa siempre el conteo exacto del texto final (sin título ni notas).
+- Hay una tarea programada en Claude que cada domingo avisa qué columna toca esa semana.
 
 ## Idioma
 
@@ -53,4 +59,4 @@ Preferir: oraciones concretas, sujeto y verbo claros, datos y nombres propios en
 - `publicadas/`: versión final tal como se publicó.
 - `.claude/skills/columna/`: skill para escribir una columna paso a paso (`/columna`).
 
-Nombre de archivo: `AAAA-MM-DD-medio-tema.md`, donde la fecha es la de entrega y `medio` es `soberano` o `spr`. Ejemplo: `2026-12-09-soberano-presupuesto-michoacan.md`.
+Nombre de archivo: `AAAA-MM-DD-medio-tema.md`, donde la fecha es la de entrega y `medio` es `soberano` o `spr`. Ejemplo: `2026-12-08-soberano-presupuesto-michoacan.md`.
